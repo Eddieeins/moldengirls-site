@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Molden Girls | NYC Mold Testing</title>
+<meta name="claude:search" content="A one-page website for a women-owned mold testing and inspection company serving New York City's five boroughs. Visitors pick what's going on in their home, follow the inspection as a four-part visit, read how results are verified, meet the team, see where the company is based on a schematic borough map, compare prices, read FAQs and book through a short form. Bright, airy, clean look with a sunlit apartment and skyline, elegant serif headlines and deep evergreen accents, like a calm wellness brand site.">
+<meta name="description" content="Women-owned, independent mold testing across all five NYC boroughs. Careful, clean visits, accredited lab results and a plain-English report. Book online.">
+<meta property="og:title" content="Molden Girls | Women-owned Mold Testing in NYC">
+<meta property="og:description" content="Calm, careful, independent mold testing. Lab-verified answers and a clean visit, anywhere in the five boroughs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moldengirls.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Molden Girls","url":"https://moldengirls.com","description":"Women-owned, independent mold testing and inspection in New York City.","areaServed":["Manhattan","Brooklyn","Queens","The Bronx","Staten Island"],"telephone":"+1-347-555-0142","email":"hello@moldengirls.com"}</script>
+<style>
+/* VOICE: calm, caring, exact: a women-owned team that treats your home like their own
+   IDEA: a freshly cleaned, sunlit New York apartment, with the inspection laid out like a careful lab method
+   PICTURE: full-bleed sunlit room with a skyline window; small line drawings for each step; a schematic borough map
+   COLOUR and TYPE: clean white and mist, deep evergreen, warm amber highlight; Instrument Serif headlines, Figtree body
+   LAYOUT: airy bands with short lines, clickable situations that prefill the booking form, booking bar pinned at the bottom */
+:root{color-scheme:light;--bg:#ffffff;--mist:#eef3f1;--ever:#12332f;--ink:#162623;--mute:#56645f;--line:#dbe4e0;--amber:#e9a157;--sage:#7fa596}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.01em;text-wrap:balance;margin:0 0 .35em}
+h1 em,h2 em{color:var(--sage)}h2{font-size:clamp(38px,5vw,60px)}h3{font:600 20px/1.3 Figtree,sans-serif;margin:0 0 .35em}p{margin:0 0 1em}a{color:inherit}
+.band{padding:clamp(60px,8vw,120px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}.mist{background:var(--mist)}.deep{background:var(--ever);color:#eef3f1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;background:var(--ever);color:#fff;font:600 16px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);background:#1c4842}.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.ph{background:#fbe7a6;color:#2b2200;border-radius:4px;padding:0 4px}
+.lede{font-size:19px;color:var(--mute);max-width:56ch}.deep .lede{color:#bfd2cc}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:28px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 30px "Instrument Serif",Georgia,serif;white-space:nowrap;color:var(--ever)}
+.logo svg{width:38px;height:38px;flex:none}
+.nav{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:15px}.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
+@media(max-width:940px){.nav{display:none}.top .btn{margin-left:auto}}
+@media(max-width:440px){.top .btn{display:none}}
+</style>
+<header class="top"><div class="in">
+  <a class="logo" href="#top" aria-label="Molden Girls home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="#eef3f1" stroke="#12332f" stroke-width="3.5"/><path d="M9.5 20.5 17 13.5l7.5 7v5.5h-15z" fill="#12332f"/><circle cx="14.5" cy="23" r="1.6" fill="#e9a157"/><circle cx="19" cy="21.5" r="1.2" fill="#e9a157"/><path d="m26.5 26.5 8 8" stroke="#e9a157" stroke-width="5" stroke-linecap="round"/></svg>
+    Molden Girls</a>
+  <nav class="nav" aria-label="Main"><a href="#visit">The visit</a><a href="#standard">Our standard</a><a href="#team">Our team</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <a class="btn" href="#book">Book an inspection</a>
+</div></header>
+
+<style>
+.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:center;overflow:hidden;background:#f4f6f4}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.85) 38%,rgba(255,255,255,0) 62%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding:72px max(5vw,16px)}
+.hero h1{font-size:clamp(48px,7vw,92px);max-width:10.5ch;color:var(--ever)}
+.hero .lede{max-width:40ch}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.badges li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--ever);display:flex;gap:8px;align-items:center}
+.badges li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.beam{animation:beam 8s ease-in-out infinite}@keyframes beam{50%{opacity:.55}}
+@media(max-width:760px){.hero{align-items:flex-end}.scene{height:380px;bottom:auto}.hero::after{background:linear-gradient(180deg,rgba(255,255,255,0) 0,rgba(255,255,255,0) 250px,#fff 370px)}.hero .wrap{padding-top:330px;padding-bottom:56px}}
+</style>
+<section class="hero" id="top">
+  <svg class="scene" viewBox="0 0 1440 860" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f8f6"/><stop offset="1" stop-color="#e6ece9"/></linearGradient>
+      <linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcdbe6"/><stop offset="1" stop-color="#eaf3f2"/></linearGradient>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6dc" stop-opacity=".85"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></linearGradient>
+      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8dccb"/><stop offset="1" stop-color="#d9c8b1"/></linearGradient>
+    </defs>
+    <rect width="1440" height="860" fill="url(#wall)"/>
+    <rect x="780" y="96" width="520" height="560" rx="6" fill="#ffffff"/>
+    <rect x="800" y="116" width="480" height="520" fill="url(#skyg)"/>
+    <g fill="#a9c4cc"><rect x="830" y="420" width="60" height="216"/><rect x="900" y="360" width="44" height="276"/><path d="M968 636V300l22-40 22 40v336z"/><rect x="986" y="220" width="8" height="44"/><rect x="1030" y="400" width="70" height="236"/><rect x="1110" y="330" width="52" height="306"/><rect x="1172" y="440" width="84" height="196"/></g>
+    <g fill="#c3d7dc"><rect x="850" y="500" width="40" height="136"/><rect x="1090" y="480" width="40" height="156"/><rect x="1200" y="390" width="40" height="246"/></g>
+    <circle cx="1210" cy="200" r="40" fill="#fff4d2"/>
+    <path d="M1040 116v520M800 376h480" stroke="#ffffff" stroke-width="14"/>
+    <rect x="770" y="648" width="540" height="20" rx="4" fill="#ffffff"/><rect x="770" y="666" width="540" height="8" fill="#d6dfdb"/>
+    <path class="beam" d="M800 636 1280 636 1180 860 540 860z" fill="url(#sun)"/>
+    <rect y="760" width="1440" height="100" fill="url(#floor)"/><rect y="756" width="1440" height="6" fill="#ffffff"/>
+    <g transform="translate(1330 520)"><path d="M-40 236h80l-12-80h-56z" fill="#ffffff" stroke="#d6dfdb" stroke-width="3"/><g fill="#6f9a85"><path d="M0 160C-60 120-70 40-40 0c10 60 30 90 40 160z"/><path d="M0 160C40 100 80 60 90 10c-50 30-80 90-90 150z"/><path d="M0 160c-10-60 0-120 20-170 20 60 10 120-20 170z" fill="#86ae98"/></g></g>
+    <g transform="translate(860 700)"><rect width="300" height="60" rx="10" fill="#ffffff" stroke="#d6dfdb" stroke-width="3"/><rect x="20" y="60" width="12" height="60" fill="#c9bba6"/><rect x="268" y="60" width="12" height="60" fill="#c9bba6"/></g>
+    <g transform="translate(900 640)"><rect width="76" height="60" rx="4" fill="#12332f"/><rect x="8" y="8" width="60" height="44" fill="#f7f8f6"/><path d="M18 22h40M18 32h40M18 42h24" stroke="#c3d0cb" stroke-width="3"/><path d="m46 40 6 6 12-14" fill="none" stroke="#e9a157" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g transform="translate(1060 676)"><circle r="22" fill="none" stroke="#12332f" stroke-width="6"/><path d="M16 16l20 20" stroke="#e9a157" stroke-width="9" stroke-linecap="round"/></g>
+  </svg>
+  <div class="wrap">
+    <ul class="badges"><li>Women-owned and operated</li><li>Independent testing</li><li>Lab-verified results</li></ul>
+    <h1>Clear answers. <em>A clean home.</em></h1>
+    <p class="lede">Careful, independent mold testing for New York homes. We find the source, verify it with an accredited lab and leave every room as clean as we found it.</p>
+    <div class="cta"><a class="btn" href="#book">Book an inspection</a><a class="btn ghost" href="#visit">See how a visit works</a></div>
+  </div>
+</section>
+
+<style>
+.strip{background:var(--ever);color:#eef3f1;overflow:hidden;white-space:nowrap;padding:14px 0}
+.strip .t{display:inline-flex;gap:36px;padding-right:36px;font:italic 400 24px "Instrument Serif",serif;animation:slide 42s linear infinite}
+.strip span::after{content:"✦";margin-left:36px;font-size:13px;color:var(--amber);vertical-align:middle;font-style:normal}
+@keyframes slide{to{transform:translateX(-100%)}}
+</style>
+<div class="strip" aria-label="Serving Manhattan, Brooklyn, Queens, the Bronx and Staten Island">
+  <div class="t" aria-hidden="true"><span>Manhattan</span><span>Brooklyn</span><span>Queens</span><span>The Bronx</span><span>Staten Island</span><span>Women-owned</span><span>Lab-verified</span><span>Clean visits</span></div><div class="t" aria-hidden="true"><span>Manhattan</span><span>Brooklyn</span><span>Queens</span><span>The Bronx</span><span>Staten Island</span><span>Women-owned</span><span>Lab-verified</span><span>Clean visits</span></div>
+</div>
+
+<style>
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,96px);align-items:start}
+.intro p.big{font:400 clamp(26px,2.6vw,32px)/1.3 "Instrument Serif",serif;color:var(--ever)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chip{font:500 16px Figtree,sans-serif;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;cursor:pointer;transition:border-color .2s,background .2s}
+.chip:hover{border-color:var(--ever);background:var(--mist)}
+@media(max-width:820px){.intro .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band intro"><div class="wrap">
+  <div>
+    <h2>Finding mold is stressful.<br><em>The next step shouldn't be.</em></h2>
+    <p class="big">We'll listen first, explain everything as we go and give you a straight answer, even if the answer is that you're fine.</p>
+  </div>
+  <div>
+    <h3>What's going on at home?</h3>
+    <p style="color:var(--mute)">Pick what sounds closest. We'll add it to your booking request.</p>
+    <div class="chips" id="chips">
+      <button class="chip" type="button">There's a musty smell</button><button class="chip" type="button">I can see mold</button><button class="chip" type="button">We had a leak or flood</button><button class="chip" type="button">Allergies or asthma at home</button><button class="chip" type="button">I'm buying or renting</button><button class="chip" type="button">My landlord won't act</button><button class="chip" type="button">Checking a cleanup worked</button>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.visit .rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px}
+.stop{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.stop svg{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#f7faf9}
+.stop div{padding:20px 22px 26px}.stop p{margin:0;color:var(--mute);font-size:16px}
+.stop small{display:block;font:italic 400 22px "Instrument Serif",serif;color:var(--sage);margin-bottom:2px}
+.promise{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;margin-top:28px;background:#fff;border-radius:22px;padding:clamp(24px,3vw,40px)}
+.promise ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.promise li{display:flex;gap:10px;align-items:flex-start;font-size:16px}.promise svg{flex:none;margin-top:4px}
+@media(max-width:980px){.visit .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.stop{flex:0 0 min(78%,320px);scroll-snap-align:start}.promise{grid-template-columns:1fr}}
+@media(max-width:560px){.promise ul{grid-template-columns:1fr}}
+</style>
+<section class="band mist visit" id="visit"><div class="wrap">
+  <h2>The visit</h2>
+  <p class="lede">From booking to report in about a week. Most visits take one to two hours.</p>
+  <div class="rail">
+    <article class="stop"><svg viewBox="0 0 240 180" aria-hidden="true"><rect x="88" y="40" width="64" height="112" rx="30" fill="#eef3f1" stroke="#12332f" stroke-width="4"/><circle cx="138" cy="100" r="5" fill="#e9a157"/><path d="M56 152h128" stroke="#12332f" stroke-width="4" stroke-linecap="round"/></svg>
+      <div><small>Arrive</small><h3>We listen first</h3><p>You walk us through what you've noticed: smells, leaks, symptoms, history. That shapes where we look.</p></div></article>
+    <article class="stop"><svg viewBox="0 0 240 180" aria-hidden="true"><rect x="52" y="44" width="136" height="92" rx="12" fill="#fff" stroke="#12332f" stroke-width="4"/><circle cx="120" cy="90" r="30" fill="#e9a157" opacity=".25"/><circle cx="120" cy="90" r="16" fill="#e9a157" opacity=".6"/><circle cx="120" cy="90" r="6" fill="#12332f"/><path d="M104 136v18h32v-18" fill="none" stroke="#12332f" stroke-width="4"/></svg>
+      <div><small>Inspect</small><h3>Find the water</h3><p>Moisture meters and thermal imaging, room by room, to find hidden dampness without opening walls.</p></div></article>
+    <article class="stop"><svg viewBox="0 0 240 180" aria-hidden="true"><path d="M100 36h40M106 36v76l-30 46a6 6 0 0 0 5 9h78a6 6 0 0 0 5-9l-30-46V36" fill="#fff" stroke="#12332f" stroke-width="4" stroke-linejoin="round"/><path d="M88 138h64l-10-20h-44z" fill="#7fa596"/><circle cx="112" cy="128" r="4" fill="#fff"/><circle cx="128" cy="132" r="3" fill="#fff"/></svg>
+      <div><small>Verify</small><h3>Let the lab decide</h3><p>Air or surface samples, sealed and sent to an accredited lab, so the results aren't our opinion.</p></div></article>
+    <article class="stop"><svg viewBox="0 0 240 180" aria-hidden="true"><rect x="72" y="30" width="96" height="128" rx="8" fill="#fff" stroke="#12332f" stroke-width="4"/><path d="M96 30v-8h48v8" fill="none" stroke="#12332f" stroke-width="4"/><path d="M90 70h60M90 92h60M90 114h36" stroke="#c3d0cb" stroke-width="4" stroke-linecap="round"/><path d="m130 124 10 10 20-24" fill="none" stroke="#e9a157" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><small>Report</small><h3>Clear next steps</h3><p>Photos, readings and lab results in plain English, plus a remediation plan if one is needed.</p></div></article>
+  </div>
+  <div class="promise">
+    <div><h2 style="font-size:clamp(30px,3.4vw,42px)">Our clean-visit promise</h2><p style="color:var(--mute);margin:0">Your home should feel better after we leave, not worse.</p></div>
+    <ul>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9.5 4 4 8-9" fill="none" stroke="#e9a157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Shoe covers on, every room</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9.5 4 4 8-9" fill="none" stroke="#e9a157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Drop cloths under any sampling</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9.5 4 4 8-9" fill="none" stroke="#e9a157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Non-invasive tools first, no holes unless you agree</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9.5 4 4 8-9" fill="none" stroke="#e9a157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Sample sites sealed and wiped down</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9.5 4 4 8-9" fill="none" stroke="#e9a157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Furniture put back where it was</li>
+      <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9.5 4 4 8-9" fill="none" stroke="#e9a157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>A quick walkthrough before we go</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.std .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid #2d524c}
+.std .grid div{padding:28px 24px 8px 0;border-right:1px solid #2d524c;margin-right:24px}.std .grid div:last-child{border:0;margin:0}
+.std h3{font:400 30px "Instrument Serif",serif;color:#fff}.std p{color:#bfd2cc;font-size:16px}
+.std .note{color:#bfd2cc;font-size:15px;margin-top:28px;max-width:70ch}
+@media(max-width:900px){.std .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.std .grid div{border-right:0;margin-right:0;border-bottom:1px solid #2d524c}}
+@media(max-width:540px){.std .grid{grid-template-columns:1fr}}
+</style>
+<section class="band deep std" id="standard"><div class="wrap">
+  <h2>The Molden Girls standard</h2>
+  <p class="lede">You shouldn't have to take our word for it. Every finding is something you can check.</p>
+  <div class="grid">
+    <div><h3>Measured</h3><p>Moisture readings and thermal images recorded at each location, with photos you can see for yourself.</p></div>
+    <div><h3>Lab-verified</h3><p>Samples analyzed by an AIHA-accredited microbiology lab, with outdoor baselines for comparison.</p></div>
+    <div><h3>Documented</h3><p>Chain-of-custody forms, original lab reports and a plain-English summary in one file you keep.</p></div>
+    <div><h3>Independent</h3><p>New York law separates mold assessment from remediation on the same project. We only test, so there's no upsell.</p></div>
+  </div>
+  <p class="note">Assessments performed under New York State mold licensing. License no. <span class="ph">add once issued</span></p>
+</div></section>
+
+<style>
+.team .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.portraits{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.portrait{aspect-ratio:4/5;border-radius:200px 200px 22px 22px;background:linear-gradient(160deg,#eef3f1,#d7e4df);display:grid;place-items:end center;padding:18px;text-align:center;font-size:14px;color:var(--mute)}
+.portrait:nth-child(2){margin-top:48px;background:linear-gradient(160deg,#f6ede2,#ead9c4)}
+.team blockquote{margin:24px 0 0;padding-left:20px;border-left:3px solid var(--amber);font:italic 400 24px/1.35 "Instrument Serif",serif;color:var(--ever)}
+@media(max-width:820px){.team .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band team" id="team"><div class="wrap">
+  <div class="portraits" aria-label="Founder photos to come"><div class="portrait"><span class="ph">Founder photo</span></div><div class="portrait"><span class="ph">Founder photo</span></div></div>
+  <div>
+    <h2>Women-owned. <em>Home-first.</em></h2>
+    <p class="lede">Molden Girls is a women-owned and operated company. We started it because we know what it's like to worry about the air in your own home, and how hard it is to find someone who'll explain it without a sales pitch.</p>
+    <p style="color:var(--mute)">The person who books your visit is the person who shows up, and the person you can call afterward with questions. <span class="ph">Add a sentence about the founders' backgrounds here.</span></p>
+    <blockquote>We treat every home like it's our own, and every question like it matters. It does.</blockquote>
+  </div>
+</div></section>
+
+<style>
+.where .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.map svg{width:100%;height:auto;display:block}
+.where ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.where li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:10px}.where li b{white-space:nowrap;font-weight:600}
+.small{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:820px){.where .wrap{grid-template-columns:1fr}.map{order:2}}
+</style>
+<section class="band mist where"><div class="wrap">
+  <div>
+    <h2>Centrally based. <em>Close to you.</em></h2>
+    <p class="lede">We're based in <span class="ph">your neighborhood</span>, in the middle of the city, so most visits can be booked within days, not weeks.</p>
+    <ul><li><span>Manhattan</span><b>Typical wait <span class="ph">2–3 days</span></b></li><li><span>Brooklyn</span><b>Typical wait <span class="ph">2–3 days</span></b></li><li><span>Queens</span><b>Typical wait <span class="ph">2–4 days</span></b></li><li><span>The Bronx</span><b>Typical wait <span class="ph">3–5 days</span></b></li><li><span>Staten Island</span><b>Typical wait <span class="ph">3–5 days</span></b></li></ul>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 420 440" role="img" aria-label="Schematic map of the five boroughs with the Molden Girls base near the center">
+      <g fill="#ffffff" stroke="#12332f" stroke-width="2.5" stroke-linejoin="round">
+        <path d="M206 24l70-6 52 26 10 52-40 34-58-8-30-30z"/>
+        <path d="M196 66l18 10-6 70-22 76-18 26-10-8 12-82z"/>
+        <path d="M240 152l62-14 70 20 30 56-12 70-60 24-56-20-26-44-10-60z"/>
+        <path d="M168 268l30-26 42 14 34 40 22 36-40 34-70 8-42-30 2-46z"/>
+        <path d="M34 330l58-16 34 24-6 52-46 26-44-20-8-40z"/>
+      </g>
+      <g font-family="Figtree,sans-serif" font-size="15" font-weight="600" fill="#12332f" text-anchor="middle">
+        <text x="276" y="70">The Bronx</text><text x="140" y="150">Manhattan</text><text x="324" y="216">Queens</text><text x="226" y="340">Brooklyn</text><text x="78" y="434">Staten Island</text>
+      </g>
+      <circle cx="198" cy="262" r="38" fill="#e9a157" opacity=".18"/><circle cx="198" cy="262" r="10" fill="#e9a157" stroke="#fff" stroke-width="3"/>
+    </svg>
+    <p class="small">Schematic, not to scale. Move the pin to your actual base.</p>
+  </div>
+</div></section>
+
+<style>
+.tiers{display:grid;grid-template-columns:minmax(0,1.15fr) repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.tier{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.tier.feat{background:var(--ever);color:#fff;border:0}.tier.feat li,.tier.feat .sub{color:#bfd2cc}
+.sub{color:var(--mute);margin:0;font-size:15px}
+.price{font:400 54px "Instrument Serif",serif;line-height:1;white-space:nowrap;margin:12px 0 4px}.price small{font:500 15px Figtree,sans-serif;opacity:.7}
+.tier ul{list-style:none;padding:0;margin:16px 0 22px;flex:1;font-size:15px;color:var(--mute)}
+.tier li{padding:8px 0;border-top:1px solid var(--line)}.tier.feat li{border-color:#2d524c}
+.tier.feat .btn{background:var(--amber);color:#2a1606}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+@media(max-width:1000px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.tiers{grid-template-columns:1fr}}
+</style>
+<section class="band" id="pricing"><div class="wrap">
+  <h2>Simple, upfront pricing</h2>
+  <p class="lede">Your price is confirmed before we arrive. Nothing is added on site.</p>
+  <div class="tiers">
+    <div class="tier feat"><h3>Inspection + lab testing</h3><p class="sub">Most booked</p><div class="price">$<span class="ph">495</span> <small>starting</small></div><ul><li>Full inspection</li><li>Up to 3 lab samples</li><li>Remediation plan if needed</li></ul><a class="btn" href="#book">Book now</a></div>
+    <div class="tier"><h3>Inspection</h3><p class="sub">Find the source</p><div class="price">$<span class="ph">295</span> <small>starting</small></div><ul><li>Visual inspection</li><li>Moisture + thermal</li><li>Photo report</li></ul><a class="btn ghost" href="#book">Book</a></div>
+    <div class="tier"><h3>Clearance</h3><p class="sub">After remediation</p><div class="price">$<span class="ph">350</span> <small>starting</small></div><ul><li>Visual check</li><li>Air samples</li><li>Pass/fail letter</li></ul><a class="btn ghost" href="#book">Book</a></div>
+    <div class="tier"><h3>Larger spaces</h3><p class="sub">Buildings and offices</p><div class="price" style="font-size:44px">Quote</div><ul><li>Multi-unit buildings</li><li>Commercial spaces</li><li>Ongoing monitoring</li></ul><a class="btn ghost" href="#book">Ask us</a></div>
+  </div>
+  <p class="note">Highlighted figures are sample prices. Set your own before launch.</p>
+</div></section>
+
+<style>
+.book .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:start}
+form{background:#fff;border-radius:24px;padding:clamp(20px,3vw,36px);display:grid;gap:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}label span{font-weight:400;color:var(--mute)}
+input,select,textarea{font:16px Figtree,sans-serif;color:var(--ink);background:#f7faf9;border:1.5px solid var(--line);border-radius:12px;min-height:50px;padding:10px 14px;width:100%}
+textarea{min-height:100px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:var(--ever);outline:2px solid var(--amber);outline-offset:1px}
+form .btn{justify-self:start}
+.err{color:#b02a17;font-size:14px;min-height:1em;margin:0}
+.done{display:none;background:var(--ever);color:#fff;border-radius:24px;padding:36px}.done p{color:#bfd2cc;margin:0}
+.contact{margin-top:24px;display:grid;gap:6px;color:var(--mute)}
+@media(max-width:800px){.book .wrap,.row{grid-template-columns:1fr}form .btn{justify-self:stretch}}
+</style>
+<section class="band mist book" id="book"><div class="wrap">
+  <div>
+    <h2>Book an inspection</h2>
+    <p class="lede">Takes about a minute. A real person from our team will confirm your time within one business day.</p>
+    <div class="contact"><div>Prefer to talk? Call or text <a href="tel:+13475550142"><span class="ph">(347) 555-0142</span></a></div><div>Email <a href="mailto:hello@moldengirls.com"><span class="ph">hello@moldengirls.com</span></a></div></div>
+  </div>
+  <div>
+    <form id="f" novalidate>
+      <div class="row"><label>Name<input id="name" name="name" autocomplete="name" required></label><label>Phone<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
+      <label>Email <span>(optional)</span><input id="email" name="email" type="email" autocomplete="email"></label>
+      <div class="row">
+        <label>Borough<select id="boro" name="borough" required><option value="">Choose…</option><option>Manhattan</option><option>Brooklyn</option><option>Queens</option><option>The Bronx</option><option>Staten Island</option></select></label>
+        <label>Preferred date<input id="date" name="date" type="date" required></label>
+      </div>
+      <label>Service<select id="svc" name="service"><option>Inspection + lab testing</option><option>Inspection only</option><option>Clearance testing</option><option>Not sure, help me choose</option></select></label>
+      <label>What's going on? <span>(optional)</span><textarea id="msg" name="message" placeholder="e.g. Musty smell in the bedroom closet since a leak upstairs last month"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit">Request my inspection</button>
+    </form>
+    <div class="done" id="done" tabindex="-1" aria-live="polite"><h2 style="font-size:40px">Thank you, <span id="who"></span></h2><p id="doneMsg"></p></div>
+  </div>
+</div></section>
+
+<style>
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;font:400 26px/1.25 "Instrument Serif",serif;color:var(--ever);padding:20px 40px 20px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font:400 28px Figtree,sans-serif;color:var(--amber)}
+details[open] summary::after{content:"–"}details p{color:var(--mute)}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <details><summary>I can already see mold. Do I still need testing?</summary><p>Often, yes. Visible mold usually points to moisture somewhere else, and hidden growth can be larger than the spot you see. An inspection finds the source and the full extent, so a cleanup fixes the problem instead of just the stain.</p></details>
+  <details><summary>Will the inspection make a mess?</summary><p>No. We use non-invasive tools first, work on drop cloths, wear shoe covers and wipe down any sampling spots. If a small test opening would help, we'll ask before making one.</p></details>
+  <details><summary>Do you do the cleanup too?</summary><p>No, on purpose. New York law separates mold assessment from remediation on the same project. We'll give you a written plan you can take to any licensed remediator, and we can come back afterward for clearance testing.</p></details>
+  <details><summary>How long until I get results?</summary><p>The visit takes one to two hours. Lab results usually come back in a few business days, and your report follows shortly after.</p></details>
+  <details><summary>Will my landlord or insurer accept the report?</summary><p>That depends on your lease or policy. The report documents the photos, moisture readings and accredited lab results that landlords, insurers and attorneys typically ask for.</p></details>
+  <details><summary>Do I need to be home?</summary><p>Someone over 18 needs to let us in and show us the problem areas. You don't have to stay for the whole visit.</p></details>
+</div></section>
+
+<style>
+.foot{background:var(--ever);color:#bfd2cc;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:24px 56px;justify-content:space-between}
+.foot b{color:#fff;font:400 34px "Instrument Serif",serif;display:block;margin-bottom:6px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:0 1 260px}.bar .ghost{color:var(--ever)}
+</style>
+<footer class="band foot"><div class="wrap">
+  <div><b>Molden Girls</b>Women-owned, independent mold testing for all five boroughs of New York City.</div>
+  <div>Call or text <span class="ph">(347) 555-0142</span><br><span class="ph">hello@moldengirls.com</span><br>NYS mold assessor license no. <span class="ph">pending</span></div>
+  <div>© <span id="yr"></span> Molden Girls</div>
+</div></footer>
+
+<div class="bar"><a class="btn ghost" href="tel:+13475550142">Call</a><a class="btn" href="#book">Book an inspection</a></div>
+
+<script>
+{
+  // ===== SETUP: paste your form endpoint here once you have one (e.g. Formspree, Basin, or your CRM's web-form URL).
+  // While empty, the form shows a preview message and sends nothing.
+  const FORM_ENDPOINT = '';
+
+  const pad = n => String(n).padStart(2, '0');
+  const d = new Date();
+  const today = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const $ = id => document.getElementById(id);
+  $('date').min = today;
+  $('yr').textContent = d.getFullYear();
+
+  // Situation chips prefill the booking form
+  $('chips').addEventListener('click', e => {
+    const c = e.target.closest('.chip');
+    if (!c) return;
+    const m = $('msg'), t = c.textContent;
+    if (!m.value.includes(t)) m.value = m.value ? m.value + '. ' + t : t;
+    if (t.startsWith('Checking a cleanup')) $('svc').value = 'Clearance testing';
+    $('book').scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => $('name').focus({ preventScroll: true }), 500);
+  });
+
+  const form = $('f');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const need = [['name', 'your name'], ['phone', 'a phone number'], ['boro', 'your borough'], ['date', 'a preferred date']];
+    const miss = need.filter(([id]) => !$(id).value.trim());
+    if (miss.length) {
+      $('err').textContent = 'Please add ' + miss.map(m => m[1]).join(', ') + '.';
+      $(miss[0][0]).focus();
+      return;
+    }
+    if ($('email').value && !$('email').checkValidity()) { $('err').textContent = 'That email address looks incomplete.'; $('email').focus(); return; }
+    $('err').textContent = '';
+    let sent = false;
+    if (FORM_ENDPOINT) {
+      try {
+        const r = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+        sent = r.ok;
+      } catch (_) { sent = false; }
+      if (!sent) { $('err').textContent = 'Something went wrong sending your request. Please call or text us instead.'; return; }
+    }
+    $('who').textContent = $('name').value.trim().split(' ')[0];
+    $('doneMsg').textContent = sent
+      ? 'We got your request for ' + $('boro').value + '. Someone from our team will confirm your time within one business day.'
+      : 'Preview only: this form isn\'t connected yet, so nothing was sent. Once it\'s connected, visitors will see a confirmation here.';
+    form.style.display = 'none';
+    $('done').style.display = 'block';
+    $('done').focus();
+  });
+}
+</script>
+</body>
+</html>
